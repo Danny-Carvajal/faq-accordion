@@ -6,38 +6,56 @@
     <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
     <link rel="stylesheet" href="src/style.css">
 
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
     <title>Frontend Mentor | FAQ accordion</title>
   </head>
 
   <body>
+    <img class="bg-image" src="./src/assets/images/background-pattern-desktop.svg" alt="Background Pattern">
 
-    <h1 class="title">FAQs </h1>
+    <main class="main">
+      <div class="container">
 
-    <div class="question">What is Frontend Mentor, and how will it help me? </div>
+        <div class="header">
+          <img class="icon" src="./src/assets/images/icon-star.svg" alt="Star Icon">
+          <h1 class="title">FAQs</h1>
+        </div>
+        
+        <div class="content">
+          <div class="question-text">What is Frontend Mentor, and how will it help me?</div>
 
-      <div class="answer">Frontend Mentor offers realistic coding challenges to help developers improve their 
-      frontend coding skills with projects in HTML, CSS, and JavaScript. It's suitable for 
-      all levels and ideal for portfolio building. </div>
+          <button type="button" class="button-expand" id="1st-expand">
+          <img class="btn" src="src/assets/images/icon-plus.svg">
+          </button>
+          
+          <p class="answer-text">Frontend Mentor offers realistic coding challenges to help developers improve their 
+          frontend coding skills with projects in HTML, CSS, and JavaScript. It's suitable for 
+          all levels and ideal for portfolio building.</p>
 
-    <div class="question">Is Frontend Mentor free? </div>
+          <div class="question-text">Is Frontend Mentor free?</div>
+          <img class="button" src="src/assets/images/icon-plus.svg">
+          <p class="answer-text">Yes, Frontend Mentor offers both free and premium coding challenges, with the free 
+          option providing access to a range of projects suitable for all skill levels.</p>
 
-      <div class="answer">Yes, Frontend Mentor offers both free and premium coding challenges, with the free 
-      option providing access to a range of projects suitable for all skill levels. </div>
+          <div class="question-text">Can I use Frontend Mentor projects in my portfolio?</div>
+          <img class="button" src="src/assets/images/icon-plus.svg">
+          <p class="answer-text">Yes, you can use projects completed on Frontend Mentor in your portfolio. It's an excellent
+          way to showcase your skills to potential employers!</p>
 
-    <div class="question">Can I use Frontend Mentor projects in my portfolio? </div>
+          <div class="question-text">How can I get help if I'm stuck on a Frontend Mentor challenge?</div>
+          <img class="button" src="src/assets/images/icon-plus.svg">
+          <p class="answer-text">The best place to get help is inside Frontend Mentor's Discord community. There's a help 
+          channel where you can ask questions and seek support from other community members.</p>
 
-      <div class="answer">Yes, you can use projects completed on Frontend Mentor in your portfolio. It's an excellent
-      way to showcase your skills to potential employers!</div>
+        </div>
+      </div>
 
-    <div class="question">How can I get help if I'm stuck on a Frontend Mentor challenge? </div>
-    
-      <div class="answer">The best place to get help is inside Frontend Mentor's Discord community. There's a help 
-      channel where you can ask questions and seek support from other community members. </div>
-
-    
-    <div class="attribution">
+      <footer class="footer">
       Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
       Coded by <a href="#">Danny</a>.
-    </div>
+    </footer>
+
+    </main>
   </body>
 </html>
