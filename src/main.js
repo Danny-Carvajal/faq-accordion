@@ -2,14 +2,22 @@ const firstParagraph = document.getElementById("first-description");
 const secondParagraph = document.getElementById("second-description");
 const thirdParagraph = document.getElementById("third-description");
 const fourthParagraph = document.getElementById("fourth-description");
+
 const firstBtn = document.getElementById("first-expand");
 const secondBtn = document.getElementById("second-expand");
 const thirdBtn = document.getElementById("third-expand");
 const fourthBtn = document.getElementById("fourth-expand");
 
+const firstimg = document.getElementById("first-img");
+const secondimg = document.getElementById("second-img");
+const thirdimg = document.getElementById("third-img");
+const fourthimg = document.getElementById("fourth-img")
+
+
 firstBtn.addEventListener("click", expand1) 
 function expand1() {
     if (firstParagraph.className.includes('show-expand')) {
+
         firstParagraph.classList.replace("show-expand", "hide-expand");
     } else {
         firstParagraph.classList.replace("hide-expand", "show-expand");

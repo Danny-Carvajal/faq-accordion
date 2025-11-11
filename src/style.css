@@ -52,7 +52,7 @@ body {
   min-width: 40rem;
   max-height: 90vh;
   background-color: var(--color-white);
-  padding: 0rem 0.5rem 0rem 2.5rem;
+  padding: 0rem 2.5rem 0rem 2.5rem;
   border-radius: 2rem;
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
 }
@@ -76,7 +76,7 @@ body {
 
 .content {
   margin: 1rem 0rem 3rem 0rem;
-  padding-right: 0.5rem;
+  min-width: 36rem;
 }
 
 .item {
