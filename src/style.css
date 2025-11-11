@@ -84,6 +84,7 @@ body {
   display: flex;
   justify-content: space-between;
   margin: 2rem 1.5rem 0rem 0rem;
+  cursor: pointer;
 }
 
 .item button {
@@ -99,6 +100,10 @@ body {
   font-weight: var(--font-weight-semi-bold);
   font-size: 1.2rem;
   display: flex;
+}
+
+.item:hover .question-text {
+  color: rgb(173, 40, 235, 1);
 }
 
 .answer-text {
@@ -175,6 +180,7 @@ footer.footer {
   display: flex;
   justify-content: space-between;
   margin: 1rem 1.5rem 0rem 0rem;
+  cursor: pointer;
 }
 
 .item button {
@@ -190,6 +196,10 @@ footer.footer {
   font-weight: var(--font-weight-semi-bold);
   font-size: 1.2rem;
   display: flex;
+}
+
+.item:hover question-text {
+  color: rgb(173, 40, 235, 1);
 }
 
 .answer-text {
